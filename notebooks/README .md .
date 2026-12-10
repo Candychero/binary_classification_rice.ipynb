@@ -1,0 +1,3 @@
+This  notebook contains all the necessary codes to train the binary classifier  
+How to calculate metrics for a binary classifier at different thresholds and
+How to compare AUC and ROC of two different models.
