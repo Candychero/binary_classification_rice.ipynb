@@ -1,0 +1,13 @@
+#@title Plot three features in 3D by entering their names and running this cell
+
+x_axis_data = 'Perimeter'  # @param {type: "string"}
+y_axis_data = 'Eccentricity'  # @param {type: "string"}
+z_axis_data = 'Convex_Area'  # @param {type: "string"}
+
+px.scatter_3d(
+    rice_dataset,
+    x=x_axis_data,
+    y=y_axis_data,
+    z=z_axis_data,
+    color='Class',
+).show()
